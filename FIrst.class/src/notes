@@ -1,0 +1,21 @@
+primitive datatypes:
+
+these are those primitive datatypes which stores actual values.
+these all are built in functions.
+int char boolean double
+
+non primitive datypes:
+these are the ones which stores reference to the object.
+non primitive datatypes are created by the programmer except for String.
+
+String name = "Sourav";
+
+internally it work like
+String name = new String("Sourav")
+
+just like we create object in java previously.
+
+typecasting:
+
+converting one data type into another
+
