@@ -1,8 +1,8 @@
 public class TypeCasting {
     public static void main(String[] args) {
         //widening typecasting
-        int myint = 20;
-        double mydouble = myint;
+        int typecase1 = 20;
+        double mydouble = typecase1;
         //narrowing typecastoing
         double newdouble = 20.89;
         int newint = (int) newdouble;
