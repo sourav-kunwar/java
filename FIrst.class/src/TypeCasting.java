@@ -3,7 +3,7 @@ public class TypeCasting {
         //widening typecasting
         int typecase1 = 20;
         double mydouble = typecase1;
-        //narrowing typecastoing
+        //narrowing typecasting
         double newdouble = 20.89;
         int newint = (int) newdouble;
 
