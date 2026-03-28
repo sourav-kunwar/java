@@ -19,6 +19,6 @@ public class Max {
 //        System.out.println(max);
     // using method
         int max = Math.max(c,Math.max(a,b));
-        System.out.println(max);
+        System.out.println("Maxi is: " + max);
     }
 }
